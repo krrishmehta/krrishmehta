@@ -1,7 +1,7 @@
 <h1 align="center">🚀 Krrish Mehta</h1>
-<h3 align="center">
+<h2 align="center">
 AI Model Developer • Full-Stack Web Developer • Desktop App Developer
-</h3>
+</h2>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=krrishmehta&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
